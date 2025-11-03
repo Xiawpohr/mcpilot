@@ -5,11 +5,15 @@
 
 MCPilot provides a suite of MCP servers that empower LLMs to interact with blockchains through the MetaMask wallet—ensuring users never have to expose their private keys or risk losing their assets. It serves as an essential toolkit for connecting AI with blockchain technology, and also helps streamline user onboarding on chain.
 
+<a href="https://glama.ai/mcp/servers/@Xiawpohr/mcpilot">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Xiawpohr/mcpilot/badge" alt="MCPilot MCP server" />
+</a>
+
 ## Description
 
 LLMs are already transforming the way we interact with digital tools. Instead of reading manuals or learning complex systems, we can simply use natural language to ask an LLM to complete tasks for us. This greatly simplifies user onboarding, especially in Web3. With this vision in mind, many Web3 and DeFi agents have already been developed to make decentralized services more accessible and user-friendly.
 
-However, most of these agents share a critical drawback: users are required to share their private keys with the AI agent in order to sign transactions. This poses a significant security risk, as any compromise could result in the loss of a user’s assets.
+However, most of these agents share a critical drawback: users are required to share their private keys with the AI agent in order to sign transactions. This poses a significant security risk, as any compromise could result in the loss of a user's assets.
 
 MCPilot solves this issue by integrating LLMs with MetaMask, one of the most trusted crypto wallets in the ecosystem. This approach ensures that private keys remain securely within the wallet and are never exposed. With MCPilot, users can manage their entire Web3 experience through natural language, with the power of AI—safely and securely.
 
@@ -17,7 +21,7 @@ MCPilot solves this issue by integrating LLMs with MetaMask, one of the most tru
 
 - **Blockchain interaction with nature language**
 
-No code, no jargon — just tell the AI what you want to do. From token swaps to bridging to contract signing, “MCPilot” processes plain language and uses many agentic tools to complete your missions.
+No code, no jargon — just tell the AI what you want to do. From token swaps to bridging to contract signing, "MCPilot" processes plain language and uses many agentic tools to complete your missions.
 
 - **Keep your private key store in a secure crypto wallet**
 
@@ -36,7 +40,7 @@ Tech Stack:
 - MetaMask: A leading crypto wallet that enables users to interact with the Ethereum blockchain and decentralized applications (dApps) by securely managing their private keys.
 - MCP (Model Context Protocol): A protocol designed to simplify and standardize how AI models interact with external data and tools, enabling them to access real-time information beyond their built-in knowledge.
 
-We’ve developed a suite of MCP servers, each offering specialized tools that extend the capabilities of LLMs:
+We've developed a suite of MCP servers, each offering specialized tools that extend the capabilities of LLMs:
 
 - metamask-mcp: Enables LLMs to interact with MetaMask for secure wallet operations.
 - chainlist-mcp: Provides information on all supported blockchain networks.
